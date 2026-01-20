@@ -1,0 +1,259 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|c:\\users\\cash\\onedrive\\documents\\computer science\\csis2614\\code\\iteminventory\\cfrmmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|solutionrelative:cfrmmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\cfrmmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|solutionrelative:cfrmmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\cfrmmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|solutionrelative:cfrmmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\citem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|solutionrelative:citem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\citem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|solutionrelative:citem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\cebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|solutionrelative:cebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\cebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|solutionrelative:cebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\cbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|solutionrelative:cbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\cbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|solutionrelative:cbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\itemtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|solutionrelative:itemtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\itemtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|solutionrelative:itemtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\cdvd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|ItemInventory.csproj|solutionrelative:cdvd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\cdvd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC265CCA-015B-45CE-85D7-296CA8FE319E}|SemesterTest2.csproj|solutionrelative:cdvd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CfrmMainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CfrmMainForm.cs",
+              "RelativeDocumentMoniker": "CfrmMainForm.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CfrmMainForm.cs [Design]",
+              "RelativeToolTip": "CfrmMainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T17:27:48.069Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CBook.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CBook.cs",
+              "RelativeDocumentMoniker": "CBook.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CBook.cs",
+              "RelativeToolTip": "CBook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:18:03.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CEbook.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CEbook.cs",
+              "RelativeDocumentMoniker": "CEbook.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CEbook.cs",
+              "RelativeToolTip": "CEbook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:17:56.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CItem.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CItem.cs",
+              "RelativeDocumentMoniker": "CItem.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CItem.cs",
+              "RelativeToolTip": "CItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:17:53.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:17:49.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CfrmMainForm.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CfrmMainForm.cs",
+              "RelativeDocumentMoniker": "CfrmMainForm.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CfrmMainForm.cs",
+              "RelativeToolTip": "CfrmMainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:11:55.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:10:33.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CItem.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CItem.cs",
+              "RelativeDocumentMoniker": "CItem.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CItem.cs",
+              "RelativeToolTip": "CItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:10:28.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CEbook.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CEbook.cs",
+              "RelativeDocumentMoniker": "CEbook.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CEbook.cs",
+              "RelativeToolTip": "CEbook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:10:26.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CBook.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CBook.cs",
+              "RelativeDocumentMoniker": "CBook.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CBook.cs",
+              "RelativeToolTip": "CBook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:10:13.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CfrmMainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CfrmMainForm.cs",
+              "RelativeDocumentMoniker": "CfrmMainForm.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\SemesterTest2 - 2nd\\CfrmMainForm.cs [Design]",
+              "RelativeToolTip": "..\\SemesterTest2 - 2nd\\CfrmMainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T14:07:36.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ItemType.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\ItemType.cs",
+              "RelativeDocumentMoniker": "ItemType.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\ItemType.cs",
+              "RelativeToolTip": "ItemType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:18:11.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ItemType.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\ItemType.cs",
+              "RelativeDocumentMoniker": "ItemType.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\ItemType.cs",
+              "RelativeToolTip": "ItemType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T14:42:05.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CDvd.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CDvd.cs",
+              "RelativeDocumentMoniker": "CDvd.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CDvd.cs",
+              "RelativeToolTip": "CDvd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:17:59.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CDvd.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CDvd.cs",
+              "RelativeDocumentMoniker": "CDvd.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\ItemInventory\\CDvd.cs",
+              "RelativeToolTip": "CDvd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T12:10:22.3Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
